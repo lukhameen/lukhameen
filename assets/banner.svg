@@ -8,16 +8,13 @@
     </linearGradient>
     <style>
       .t{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff}
-      .name{font-size:62px;font-weight:700;letter-spacing:1px;animation:fade 1.2s ease-out both}
-      .sub{font-size:22px;font-weight:500;fill:#9FD8E8;letter-spacing:4px;animation:fade 1.2s .4s ease-out both}
-      .line{animation:grow 1s .2s ease-out both;transform-origin:600px 0}
-      @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-      @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+      .name{font-size:62px;font-weight:700;letter-spacing:1px}
+      .sub{font-size:22px;font-weight:500;fill:#9FD8E8;letter-spacing:4px}
     </style>
   </defs>
   <path d="M0 0H1200V200C1050 245 900 170 750 205C600 240 450 175 300 210C170 240 80 215 0 200Z" fill="url(#bg)"/>
   <path d="M0 200C80 215 170 240 300 210C450 175 600 240 750 205C900 170 1050 245 1200 200" fill="none" stroke="url(#ac)" stroke-width="3" opacity="0.6"/>
   <text x="600" y="105" text-anchor="middle" class="t name">Lukhameen Sagar</text>
-  <rect x="540" y="125" width="120" height="4" rx="2" fill="url(#ac)" class="line"/>
+  <rect x="540" y="125" width="120" height="4" rx="2" fill="url(#ac)"/>
   <text x="600" y="165" text-anchor="middle" class="t sub">FOUNDER &amp; CEO · LK TECHNOLOGY</text>
 </svg>
