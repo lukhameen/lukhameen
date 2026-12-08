@@ -64,7 +64,7 @@ motto:     "Ship software that pays for itself."
 <table>
   <tr>
     <td>
-      <h3><a href="https://github.com/mrhealer78/ProxyAI">ProxyAI</a> 🛡️</h3>
+      <h3><a href="https://github.com/lukhameen/ProxyAI">ProxyAI</a> 🛡️</h3>
       <p>An Android traffic-capture proxy with <b>SSL-pinning bypass</b>, live streaming to your PC, and <b>Claude / MCP integration</b>, so an AI can analyse app traffic, find IDOR bugs and leaked secrets for you.</p>
       <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
