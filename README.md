@@ -81,6 +81,34 @@ motto:     "Ship software that pays for itself."
       <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT" />
     </td>
   </tr>
+  <tr>
+    <td>
+      <h3><a href="https://github.com/lukhameen/boda-lending">Piki: Boda Lending</a> 🏍️</h3>
+      <p><b>Motorcycle hire-purchase with daily payments</b> for boda boda owners. Riders pay every day; Piki tracks the remaining balance, the exact unpaid dates and the days left until the bike is paid off. The owner verifies every payment.</p>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3><a href="https://github.com/lukhameen/loanpay">LoanPay Tracker</a> 💸</h3>
+      <p><b>Loan and repayment tracking</b> for small lenders: a borrower portal, payment approvals and quick loans for walk-in customers.</p>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3><a href="https://github.com/lukhameen/nukiza-fukiza">Nukiza Fukiza</a> 🌸</h3>
+      <p><b>Sales and inventory for perfume and retail shops</b>: flexible prices, automatic profit/loss on every sale, reports and Excel export.</p>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT" />
+    </td>
+  </tr>
 </table>
 
 <br />
