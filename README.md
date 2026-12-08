@@ -1,68 +1,82 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0F2027,50:203A43,100:2C5364&text=LK%20Technology&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Software%20for%20African%20businesses&descAlignY=58&descSize=18" width="100%" alt="LK Technology" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F2027,50:203A43,100:2C5364&text=Lukhameen%20Sagar&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=Founder%20%26%20CEO%20%E2%80%A2%20LK%20Technology&descAlignY=57&descSize=20&animation=fadeIn" width="100%" alt="Lukhameen Sagar" />
 
 <a href="https://lktech.tz">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=800&color=2C9AB7&center=true&vCenter=true&width=600&lines=AI+sales+agents+on+WhatsApp;Business+management+%26+point+of+sale;Mobile-money+integrations;Security+tooling+with+AI" alt="What we build" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=2C9AB7&center=true&vCenter=true&width=650&lines=Building+software+for+African+businesses;AI+sales+agents+that+speak+Swahili;Point+of+sale+%26+business+management;Mobile-money+native%2C+from+day+one;Security+research+%2B+AI+tooling" alt="Typing intro" />
 </a>
 
 <p>
-  <a href="https://lktech.tz"><img src="https://img.shields.io/badge/Website-lktech.tz-0F2027?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <img src="https://img.shields.io/badge/Based_in-Tanzania_🇹🇿-203A43?style=for-the-badge" alt="Tanzania" />
-  <img src="https://img.shields.io/badge/Open_to-Partnerships-2C5364?style=for-the-badge" alt="Open to partnerships" />
+  <a href="https://lktech.tz"><img src="https://img.shields.io/badge/LK_Technology-lktech.tz-0F2027?style=for-the-badge&logo=googlechrome&logoColor=white" alt="LK Technology" /></a>
+  <img src="https://img.shields.io/badge/Dar_es_Salaam-Tanzania_🇹🇿-203A43?style=for-the-badge" alt="Tanzania" />
+  <img src="https://img.shields.io/badge/Open_to-Partnerships_%26_Projects-2C5364?style=for-the-badge" alt="Open to partnerships" />
 </p>
 
 </div>
 
----
+<br />
 
-### About
+## 👋 Hi, I'm Lukhameen
 
-**LK Technology** is a Tanzanian software company building practical, production-grade products for small and medium businesses across Africa.
+I'm the **founder of [LK Technology](https://lktech.tz)**, a Tanzanian software company building products that real businesses run on every day.
 
-- 💬 **Conversational AI**: WhatsApp sales agents fluent in Swahili and English
-- 🧾 **Business operations**: POS, inventory, expiry tracking, payroll and reporting
-- 💸 **Local payments**: M-Pesa, Tigo Pesa, Airtel Money and HaloPesa built in from day one
-- 🔐 **Security research**: open-source tooling for mobile app testing
+I design, build and ship **end to end**: product, backend, mobile, infrastructure and payments. My focus is software that works in the African market. It speaks **Swahili**, accepts **mobile money**, and runs reliably on the phones and connections people actually have.
 
----
+```yaml
+founder:   LK Technology  (lktech.tz)
+building:  AI on WhatsApp · business management · fintech integrations
+stack:     PHP · Python · Kotlin · Flutter · MySQL · Linux
+interests: applied AI, mobile security, scaling SaaS in Africa
+motto:     "Ship software that pays for itself."
+```
 
-### Products
+<br />
+
+## 🚀 What I've built
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="33%" valign="top" align="center">
       <h3>💬 LKChats</h3>
-      <p>AI sales agent on WhatsApp. Answers customers 24/7 in Swahili and English, detects hot leads and schedules follow-ups.</p>
-      <a href="https://lkchat.lktech.tz"><img src="https://img.shields.io/badge/Visit-lkchat.lktech.tz-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="LKChats" /></a>
-      <img src="https://img.shields.io/badge/status-live-brightgreen?style=flat-square" alt="Live" />
+      <p align="left">An <b>AI sales agent on WhatsApp</b>. Replies to customers 24/7 in Swahili and English, spots hot leads and schedules follow-ups automatically.</p>
+      <a href="https://lkchat.lktech.tz"><img src="https://img.shields.io/badge/Visit-LKChats-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="LKChats" /></a><br />
+      <sub>WhatsApp Cloud API · LLMs · Swahili NLP</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="33%" valign="top" align="center">
       <h3>📊 LK Manage</h3>
-      <p>All-in-one business management for pharmacies, shops, hotels and restaurants: point of sale, batch and expiry stock, staff and real profit.</p>
-      <a href="https://manage.lktech.tz"><img src="https://img.shields.io/badge/Visit-manage.lktech.tz-2C5364?style=flat-square&logo=googlechrome&logoColor=white" alt="LK Manage" /></a>
-      <img src="https://img.shields.io/badge/status-live-brightgreen?style=flat-square" alt="Live" />
+      <p align="left"><b>All-in-one business management</b> for pharmacies, shops, hotels and restaurants: point of sale, batch and expiry stock, staff and real profit.</p>
+      <a href="https://manage.lktech.tz"><img src="https://img.shields.io/badge/Visit-LK_Manage-2C5364?style=for-the-badge&logo=googlechrome&logoColor=white" alt="LK Manage" /></a><br />
+      <sub>Multi-branch · Multi-currency · Mobile money</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="33%" valign="top" align="center">
       <h3>🅿️ Parking Ledger</h3>
-      <p>Operations platform for parking businesses: daily takings, loans, payroll, reports and automated SMS notifications.</p>
-      <a href="https://parking.lktech.tz"><img src="https://img.shields.io/badge/Visit-parking.lktech.tz-203A43?style=flat-square&logo=googlechrome&logoColor=white" alt="Parking Ledger" /></a>
-      <img src="https://img.shields.io/badge/status-live-brightgreen?style=flat-square" alt="Live" />
+      <p align="left">An <b>operations platform for parking businesses</b>: daily takings, loans, payroll, reports and automated SMS alerts.</p>
+      <a href="https://parking.lktech.tz"><img src="https://img.shields.io/badge/Visit-Parking_Ledger-203A43?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Parking Ledger" /></a><br />
+      <sub>PHP · MySQL · SMS gateway</sub>
     </td>
   </tr>
 </table>
 
----
+<br />
 
-### Open source
+## 🔓 Open source
 
-| Project | Description | Stack |
-|---|---|---|
-| **[ProxyAI](https://github.com/mrhealer78/ProxyAI)** | Android traffic-capture proxy with SSL-pinning bypass, live PC streaming and Claude / MCP integration for AI-assisted security testing | Kotlin · Python · MCP |
+<table>
+  <tr>
+    <td>
+      <h3><a href="https://github.com/mrhealer78/ProxyAI">ProxyAI</a> 🛡️</h3>
+      <p>An Android traffic-capture proxy with <b>SSL-pinning bypass</b>, live streaming to your PC, and <b>Claude / MCP integration</b>, so an AI can analyse app traffic, find IDOR bugs and leaked secrets for you.</p>
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/MCP-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="MCP" />
+      <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT" />
+    </td>
+  </tr>
+</table>
 
----
+<br />
 
-### Tech stack
+## 🛠️ Toolbox
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,python,kotlin,dart,flutter,js,html,css,mysql,sqlite,linux,git,androidstudio,vscode&perline=7" alt="Tech stack" />
@@ -78,12 +92,16 @@
   <img src="https://img.shields.io/badge/HaloPesa-F58220?style=flat-square" alt="HaloPesa" />
 </p>
 
----
+<br />
+
+## 🤝 Let's work together
+
+I partner with businesses, investors and developers who want to build for Africa.
+**Got an idea, a project or a partnership in mind?** Reach out at **[lktech.tz](https://lktech.tz)**.
 
 <div align="center">
+<br />
 
-**Need software built for your business?** Let's talk at **[lktech.tz](https://lktech.tz)**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2C5364,50:203A43,100:0F2027&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:2C5364,50:203A43,100:0F2027&section=footer" width="100%" alt="" />
 
 </div>
