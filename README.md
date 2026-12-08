@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F2027,50:203A43,100:2C5364&text=Lukhameen%20Sagar&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=Founder%20%26%20CEO%20%E2%80%A2%20LK%20Technology&descAlignY=57&descSize=20&animation=fadeIn" width="100%" alt="Lukhameen Sagar" />
+<img src="./assets/banner.svg" width="100%" alt="Lukhameen Sagar, Founder &amp; CEO of LK Technology" />
 
 <a href="https://lktech.tz">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=2C9AB7&center=true&vCenter=true&width=650&lines=Building+software+for+African+businesses;AI+sales+agents+that+speak+Swahili;Point+of+sale+%26+business+management;Mobile-money+native%2C+from+day+one;Security+research+%2B+AI+tooling" alt="Typing intro" />
@@ -102,6 +102,6 @@ I partner with businesses, investors and developers who want to build for Africa
 <div align="center">
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:2C5364,50:203A43,100:0F2027&section=footer" width="100%" alt="" />
+<img src="./assets/footer.svg" width="100%" alt="" />
 
 </div>
